@@ -19,6 +19,7 @@
     <a href="https://stackoverflow.com/users/33290480/chavez-poon/" target="_blank" rel="noopener noreferrer">Stackoverflow</a> ⌘
     <a href="https://www.linkedin.com/in/poonlonghei/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ⌘
     <a href="mailto:poonlhchavez@gmail.com" target="_blank" rel="noopener noreferrer">E-Mail</a> ⌘
+    <a href="https://www.reddit.com/user/Frater_Cyrillus/" rel="noopener noreferrer">Reddit</a> ⌘
     <a href="https://discord.gg/dZraQNfGwe" target="_blank" rel="noopener noreferrer"">Discord</a>
   </samp>
 </p>
