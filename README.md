@@ -64,3 +64,7 @@ Thank you very much, and may God bless you!
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cloudflare.svg" height="44" alt="Cloudflare" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="44" alt="Next.js" />
 </p>
+
+<div align="center">
+  [![Top Langs](https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=poonchavez&layout=compact&langs_count=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR)](https://github.com/anuraghazra/github-readme-stats)
+</div>
