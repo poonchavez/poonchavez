@@ -68,11 +68,11 @@ Coding and website development are also longstanding personal interests. I began
 
 <hr>
 
-<h3>My website projects</h3>
+<h3>My websites</h3>
 
 Here is a few websites I have created, which I mostly build with Hugo:
 
-- https://www.chavezpoon.com (my personal website, blog and portfolio)
+- https://www.chavezpoon.com (My personal website, blog and portfolio)
 
 - https://clamansindeserto.pages.dev (My personal blog in Chinese)
 
