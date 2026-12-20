@@ -68,6 +68,18 @@ Coding and website development are also longstanding personal interests. I began
 
 <hr>
 
+<h3>My website projects</h3>
+
+Here is a few websites I have created, which I mostly build with Hugo:
+
+- https://www.chavezpoon.com (my personal website, blog and portfolio)
+
+- https://clamansindeserto.pages.dev (My personal blog in Chinese)
+
+- https://lumenorientale.pages.dev (My Roman Catholic publication website)
+
+<hr>
+
 <h3>Support me!</h3>
 
 If you find any of my projects useful, you are welcome to contribute your expertise to the codebase, share feedback, or make a small donation to support the server costs and ongoing development.
