@@ -27,12 +27,37 @@
 
 <h3>Who am I?</h3>
 
-My name is Chavez Poon, I'm a young Traditionalist Roman Catholic originally from Hong Kong, currently based in Norfolk, United Kingdom.
+My name is Chavez Poon. I am a Traditionalist Roman Catholic, originally from Hong Kong and currently based in Norfolk, United Kingdom.
 
-I'm a independent filmmaker, video producer, freelance writer and social media content creator, which my work focuses particularly on the Sacred Liturgy, the historic traditions of the Roman Catholic Church, ecclesiastical history, and contemporary Roman Catholic affairs.
+I work as an independent filmmaker, video producer, freelance writer, and social media content creator. Through these disciplines, I produce thoughtful, well-researched work exploring the Sacred Liturgy, the historic traditions of the Roman Catholic Church, ecclesiastical history, and contemporary Catholic affairs. My approach combines scholarly research, creative production, and a commitment to presenting tradition with clarity and respect.
 
-One of my personal hobbies is coding and building websites, which I started when I was around 16 years old. I believe that programming can be done in a community spirit, especially the unity with Christ.
+In addition to my independent media and content creation work, I currently serve EWTN Great Britain as a Production Assistant, contributing to a range of media projects through research, interviewing, filming, presenting, and video editing. I have covered major Catholic events throughout the United Kingdom and conducted interviews with prominent Church figures. These experiences have strengthened my understanding of Catholic broadcasting and media production, both behind and in front of the camera.
 
-If you find any of my projects useful, please consider contributing either to the codebase with your very own expertise, or with a small penny donation to help keep the server where they are made live running.
+Alongside my media work, I have more than a decade of experience in liturgical and ceremonial service, having served as an acolyte, sacristan, and master of ceremonies in Hong Kong, Macau, and the United Kingdom. This involvement in the Church's liturgical life has deepened my appreciation for the Sacred Liturgy, ecclesiastical traditions, and the historical and spiritual heritage of Catholic communities.
 
-Thank you very much and May God bless you all!
+Coding and website development are also longstanding personal interests. I began developing websites around the age of 16 and continue to enjoy creating useful, accessible digital projects. I view programming not only as a technical craft but also as an opportunity to build community and collaborate in a spirit of service and unity in Christ.
+
+If you find any of my projects useful, you are welcome to contribute your expertise to the codebase, share feedback, or make a small donation to support the server costs and ongoing development.
+
+Thank you very much, and may God bless you!
+
+<hr>
+
+<h3>My Technological Skills</h3>
+
+<h4>Languages I have learned:</h4>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" alt="HTML" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40" alt="CSS" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="40" alt="PHP" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="TailwindCSS" />
+
+<h4>Website framework and tools that I use:</h4>
+
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wordpress.svg" height="40" alt="WordPress" />
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/hugo.svg" height="40" alt="Hugo" />
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cloudflare.svg" height="40" alt="Cloudflare" />
+<img src="https://api.iconify.design/thesvg-color/mediawiki.svg" height="40" alt="MediaWiki" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
