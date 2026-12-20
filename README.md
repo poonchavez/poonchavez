@@ -37,10 +37,6 @@ Alongside my media work, I have more than a decade of experience in liturgical a
 
 Coding and website development are also longstanding personal interests. I began developing websites around the age of 16 and continue to enjoy creating useful, accessible digital projects. I view programming not only as a technical craft but also as an opportunity to build community and collaborate in a spirit of service and unity in Christ.
 
-If you find any of my projects useful, you are welcome to contribute your expertise to the codebase, share feedback, or make a small donation to support the server costs and ongoing development.
-
-Thank you very much, and may God bless you!
-
 <hr>
 
 <h3>My Technological Skills</h3>
@@ -74,6 +70,10 @@ Thank you very much, and may God bless you!
 
 <h3>Support me!</h3>
 
+If you find any of my projects useful, you are welcome to contribute your expertise to the codebase, share feedback, or make a small donation to support the server costs and ongoing development.
+
+Thank you very much, and may God bless you!
+
 <p align="center">
-  <a href="https://github.com/sponsors/poonchavez"><img src="https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86" align="right" height="32"/></a>
+  <a href="https://github.com/sponsors/poonchavez"><img src="https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86" align="center" height="32"/></a>
 </p>
