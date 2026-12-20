@@ -62,6 +62,5 @@ Thank you very much, and may God bless you!
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wordpress.svg" height="44" alt="WordPress" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/hugo.svg" height="44" alt="Hugo" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cloudflare.svg" height="44" alt="Cloudflare" />&nbsp;&nbsp;
-  <img src="https://api.iconify.design/thesvg-color/mediawiki.svg" height="44" alt="MediaWiki" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="44" alt="Next.js" />
 </p>
