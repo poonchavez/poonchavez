@@ -27,7 +27,7 @@
 
 <h3>Who am I?</h3>
 
-My name is Chavez Poon. I am a Traditionalist Roman Catholic, originally from Hong Kong and currently based in Norfolk, United Kingdom.
+My name is Chavez Poon. I am a 23 years old Traditionalist Roman Catholic originally from Hong Kong and currently based in Norfolk, United Kingdom.
 
 I work as an independent filmmaker, video producer, freelance writer, and social media content creator. Through these disciplines, I produce thoughtful, well-researched work exploring the Sacred Liturgy, the historic traditions of the Roman Catholic Church, ecclesiastical history, and contemporary Catholic affairs. My approach combines scholarly research, creative production, and a commitment to presenting tradition with clarity and respect.
 
