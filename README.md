@@ -82,12 +82,19 @@ Here is a few websites I have created, which I mostly build with Hugo:
 
 <h3>My projects</h3>
 
-**Ordo Missæ -- Order of Holy Mass**
+**1. Ordo Missæ -- Order of Holy Mass**
 
 A online digital catalog and database for the Order of Holy Mass in the Latin-Western Rite traditions of the Roman Catholic Church.
 
 - Project page: <a href="https://ordo-missae.pages.dev" target="_blank" rel="noopener noreferrer">https://ordo-missae.pages.dev</a>
 - Source code: <a href="https://github.com/poonchavez/ordo-missae" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/ordo-missae</a>
+
+**2. Windows Activation Helper**
+
+A Visual Basic .Net for checking Windows activation and using a product key you are licensed to use.
+
+- Project page: <a href="https://poonchavez.github.io/windows-activation-helper" target="_blank" rel="noopener noreferrer">https://poonchavez.github.io/windows-activation-helper</a>
+- Source code: <a href="https://github.com/poonchavez/windows-activation-helper" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/windows-activation-helper</a>
 
 <hr>
 
