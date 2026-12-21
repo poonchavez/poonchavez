@@ -93,7 +93,7 @@ A online digital catalog and database for the Order of Holy Mass in the Latin-We
 
 **2. Windows Activation Helper**
 
-A Visual Basic .Net for checking Windows activation and using a product key you are licensed to use.
+A simple Visual Basic application for checking Windows activation and using a product key you are licensed to use.
 
 - Project page: <a href="https://poonchavez.github.io/windows-activation-helper" target="_blank" rel="noopener noreferrer">https://poonchavez.github.io/windows-activation-helper</a>
 - Source code: <a href="https://github.com/poonchavez/windows-activation-helper" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/windows-activation-helper</a>
