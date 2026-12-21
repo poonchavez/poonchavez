@@ -80,6 +80,17 @@ Here is a few websites I have created, which I mostly build with Hugo:
 
 <hr>
 
+<h3>My projects</h3>
+
+**Ordo Missæ -- Order of Holy Mass**
+
+A online digital catalog and database for the Order of Holy Mass in the Latin-Western Rite traditions of the Roman Catholic Church
+
+- Project page: <a href="https://ordo-missae.pages.dev" target="_blank" rel="noopener noreferrer">https://ordo-missae.pages.dev</a>
+- Source code: <a href="https://github.com/poonchavez/ordo-missae" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/ordo-missae</a>
+
+<hr>
+
 <h3>Support me!</h3>
 
 If you find any of my projects useful, you are welcome to contribute your expertise to the codebase, share feedback, or make a small donation to support the server costs and ongoing development.
