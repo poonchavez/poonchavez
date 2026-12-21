@@ -84,7 +84,7 @@ Here is a few websites I have created, which I mostly build with Hugo:
 
 **Ordo Missæ -- Order of Holy Mass**
 
-A online digital catalog and database for the Order of Holy Mass in the Latin-Western Rite traditions of the Roman Catholic Church
+A online digital catalog and database for the Order of Holy Mass in the Latin-Western Rite traditions of the Roman Catholic Church.
 
 - Project page: <a href="https://ordo-missae.pages.dev" target="_blank" rel="noopener noreferrer">https://ordo-missae.pages.dev</a>
 - Source code: <a href="https://github.com/poonchavez/ordo-missae" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/ordo-missae</a>
