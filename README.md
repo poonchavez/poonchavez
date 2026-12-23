@@ -19,7 +19,8 @@
     <a href="https://www.linkedin.com/in/poonlonghei/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ⌘
     <a href="mailto:poonlhchavez@gmail.com" target="_blank" rel="noopener noreferrer">E-Mail</a> ⌘
     <a href="https://chavezpoon.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a> ⌘
-    <a href="https://discord.gg/dZraQNfGwe" target="_blank" rel="noopener noreferrer">Discord</a>
+    <a href="https://discord.gg/dZraQNfGwe" target="_blank" rel="noopener noreferrer">Discord</a> ⌘
+    <a href="https://www.reddit.com/user/Frater_CCM/" target="_blank" rel="noopener noreferrer">Reddit</a>
   </samp>
 </p>
 
