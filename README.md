@@ -74,7 +74,7 @@ Here is a few websites I have created, which I mostly build with Hugo:
 
 - https://www.chavezpoon.com (My personal website, blog and portfolio)
 
-- https://poonchavez.github.io (My portfolio website mainly for my website design and other developing projects)
+- https://poonchavez.github.io (My portfolio website for my website design and other developing projects)
 
 - https://clamansindeserto.pages.dev (My personal blog in Chinese)
 
