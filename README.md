@@ -67,6 +67,12 @@ Coding and website development are also longstanding personal interests. Having 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poonchavez&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="poonchavez's Top Languages" />
 </p>
 
+<h3>My GitHub Contributions</h3>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution chart" />
+</p>
+
 <hr>
 
 <h3>My websites</h3>
