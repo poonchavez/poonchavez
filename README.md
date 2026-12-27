@@ -62,11 +62,6 @@ Coding and website development are also longstanding personal interests. Having 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="44" alt="Next.js" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=poonchavez&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" alt="poonchavez's Stats" />&nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poonchavez&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="poonchavez's Top Languages" />
-</p>
-
 <h3>My GitHub Contributions</h3>
 
 <p align="center">
