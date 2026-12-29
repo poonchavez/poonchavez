@@ -59,7 +59,8 @@ Coding and website development are also longstanding personal interests. Having 
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/wordpress.svg" height="44" alt="WordPress" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/hugo.svg" height="44" alt="Hugo" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cloudflare.svg" height="44" alt="Cloudflare" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="44" alt="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="44" alt="Next.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro.svg" height="44" alt="Next.js" />
 </p>
 
 <p align="center">
