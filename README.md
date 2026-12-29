@@ -96,7 +96,7 @@ An online digital catalogue and reference database dedicated to the Order of Hol
 
 <br>
 
-2. Martyrologium Romanum -- Roman Martyrology
+**2. Martyrologium Romanum -- Roman Martyrology**
 
 - Project page: <a href="https://martyrologium-romanum.pages.dev" target="_blank" rel="noopener noreferrer">https://martyrologium-romanum.pages.dev</a>
 
