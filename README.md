@@ -89,7 +89,7 @@ Here is a few websites I have created, which I mostly build with Hugo:
 
 **1. Ordo Missæ -- Order of Holy Mass**
 
-An online digital catalogue and reference database dedicated to the Order of Holy Mass within the Latin Western liturgical traditions of the Roman Catholic Church.
+Ordo Missæ is a digital archive and scholarly reference library dedicated to documenting and preserving the Order of Holy Mass across the Latin liturgical traditions of the Roman Catholic Church. It provides a structured collection of liturgical texts and historical editions, facilitating their consultation, comparative study, and research into the development of the Roman Rite and its associated liturgical traditions.
 
 - Project page: <a href="https://ordo-missae.pages.dev" target="_blank" rel="noopener noreferrer">https://ordo-missae.pages.dev</a>
 - Source code: <a href="https://github.com/poonchavez/ordo-missae" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/ordo-missae</a>
@@ -97,6 +97,8 @@ An online digital catalogue and reference database dedicated to the Order of Hol
 <br>
 
 **2. Martyrologium Romanum -- Roman Martyrology**
+
+Martyrologium Romanum is an online digital catalogue of the Roman Martyrology, providing an organized and accessible collection of commemorations of saints, blesseds, and martyrs of the Roman Catholic Church. Entries are arranged according to the liturgical calendar, allowing visitors to browse and consult the commemorations for each day of the year. The project aims to make this important part of the Church's liturgical and historical heritage readily accessible for study, reference, and personal devotion.
 
 - Project page: <a href="https://martyrologium-romanum.pages.dev" target="_blank" rel="noopener noreferrer">https://martyrologium-romanum.pages.dev</a>
 
