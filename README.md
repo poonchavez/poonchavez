@@ -28,7 +28,7 @@
 
 <h3>Who am I?</h3>
 
-Hi there! My name is Chavez Poon. I am a 23-year-old Traditionalist Roman Catholic, originally from Hong Kong and currently based in Norfolk, United Kingdom.
+Hi there! My name is Chavez (or you can called me Cyril). I am a 23-year-old Traditionalist Roman Catholic, originally from Hong Kong and currently based in Norfolk, United Kingdom.
 
 I work as an independent filmmaker, video producer, freelance writer, and social media content creator. Through these disciplines, I produce thoughtful and well-researched work exploring the Sacred Liturgy, the historic traditions of the Roman Catholic Church, ecclesiastical history, and contemporary Catholic affairs. My approach combines scholarly research, creative storytelling, and a commitment to presenting the richness of Catholic tradition with clarity, accuracy, and respect.
 
