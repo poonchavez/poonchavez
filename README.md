@@ -28,7 +28,7 @@
 
 <h3>Who am I?</h3>
 
-Hi there! My name is Chavez Poon. I am a 23-year-old Traditionalist Roman Catholic, originally from Hong Kong and currently based in Norfolk, United Kingdom.
+Hi there! My name is Chavez (or you can called me Cyril). I am a 23-year-old Traditionalist Roman Catholic, originally from Hong Kong and currently based in Norfolk, United Kingdom.
 
 I work as an independent filmmaker, video producer, freelance writer, and social media content creator. Through these disciplines, I produce thoughtful and well-researched work exploring the Sacred Liturgy, the historic traditions of the Roman Catholic Church, ecclesiastical history, and contemporary Catholic affairs. My approach combines scholarly research, creative storytelling, and a commitment to presenting the richness of Catholic tradition with clarity, accuracy, and respect.
 
@@ -75,11 +75,13 @@ Coding and website development are also longstanding personal interests. Having 
 
 Here is a few websites I have created, which I mostly build with Hugo:
 
-- https://www.chavezpoon.com (My personal website, blog and portfolio)
+- https://www.chavezpoon.com (My Personal Website, Blog, and Portfolio
 
-- https://poonchavez.github.io (My portfolio website for my website design and other developing projects)
+- https://poonchavez.github.io (My Portfolio of Website Design and Development Projects)
 
-- https://clamansindeserto.pages.dev (My personal blog in Chinese)
+- https://clamansindeserto.pages.dev (My Personal Blog in Chinese)
+
+- https://lux-mundi-productions.pages.dev/ (My Personal Media Production Company)
 
 <hr>
 
@@ -87,14 +89,23 @@ Here is a few websites I have created, which I mostly build with Hugo:
 
 **1. Ordo Missæ -- Order of Holy Mass**
 
-An online digital catalogue and reference database dedicated to the Order of Holy Mass within the Latin Western liturgical traditions of the Roman Catholic Church.
+Ordo Missæ is a digital archive and scholarly reference library dedicated to documenting and preserving the Order of Holy Mass across the Latin liturgical traditions of the Roman Catholic Church. It provides a structured collection of liturgical texts and historical editions, facilitating their consultation, comparative study, and research into the development of the Roman Rite and its associated liturgical traditions.
 
 - Project page: <a href="https://ordo-missae.pages.dev" target="_blank" rel="noopener noreferrer">https://ordo-missae.pages.dev</a>
 - Source code: <a href="https://github.com/poonchavez/ordo-missae" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/ordo-missae</a>
 
 <br>
 
-**2. Windows Activation Helper**
+**2. Martyrologium Romanum -- Roman Martyrology**
+
+Martyrologium Romanum is an online digital catalogue of the Roman Martyrology, providing an organized and accessible collection of commemorations of saints, blesseds, and martyrs of the Roman Catholic Church. Entries are arranged according to the liturgical calendar, allowing visitors to browse and consult the commemorations for each day of the year. The project aims to make this important part of the Church's liturgical and historical heritage readily accessible for study, reference, and personal devotion.
+
+- Project page: <a href="https://martyrologium-romanum.pages.dev" target="_blank" rel="noopener noreferrer">https://martyrologium-romanum.pages.dev</a>
+- Source code: <a href="https://github.com/poonchavez/martyrologium-romanum" target="_blank" rel="noopener noreferrer">https://github.com/poonchavez/martyrologium-romanum</a>
+
+<br>
+
+**3. Windows Activation Helper**
 
 A lightweight Visual Basic application for checking Windows activation status and applying a valid product key that the user is licensed to use.
 
